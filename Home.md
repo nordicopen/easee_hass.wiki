@@ -1,5 +1,6 @@
 Welcome to the easee_hass wiki!
 
+* [[Limits of the integration|Limits]]
 * [[Sensor update frequency|UpdateFrequency]]
 * [[Home assistant energy panel data|EnergyPanel]]
 * [[Control of charging|ChargingControl]]
