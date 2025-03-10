@@ -8,5 +8,6 @@ But it updates sporadically and not at all synchronised to the hour, so data wil
 
 This all is inherent to how the Easee cloud works and it is not possible to change that.
 If you feel that it is important to you that everything is always registered on the right hour, you can create integration sensors to simulate energy sensors using the power sensors as input. See https://www.home-assistant.io/integrations/integration/#energy
+
 Note that a sensor must have state_class: total_increasing to work in the energy panel.
 The value will deviate slightly from the actual consumed energy as registered by the meter since the meter has more fine-grained access to the power data. So this is a choice you need to make.
