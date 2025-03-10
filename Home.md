@@ -1,6 +1,6 @@
 Welcome to the easee_hass wiki!
 
 * [[Sensor update frequency|UpdateFrequency]]
-* Home assistant energy panel data
+* [[Home assistant energy panel data|EnergyPanel]]
 * Control of charging
 * [[Access to attributes|Attributes]]
