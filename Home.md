@@ -5,3 +5,4 @@ Welcome to the easee_hass wiki!
 * [[Home assistant energy panel data|EnergyPanel]]
 * [[Control of charging|ChargingControl]]
 * [[Access to attributes|Attributes]]
+* [[Use HA for billing|Billing]]
