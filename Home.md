@@ -6,3 +6,4 @@ Welcome to the easee_hass wiki!
 * [[Control of charging|ChargingControl]]
 * [[Access to attributes|Attributes]]
 * [[Use HA for billing|Billing]]
+* [[No Sites Found|SitesFavorites]
