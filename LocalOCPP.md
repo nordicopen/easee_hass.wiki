@@ -1,1 +1,1 @@
-This is an experimental feature.
+This is an experimental feature since it is very much under development at Easee at the time of writing.
