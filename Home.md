@@ -7,3 +7,4 @@ Welcome to the easee_hass wiki!
 * [[Access to attributes|Attributes]]
 * [[Use HA for billing|Billing]]
 * [[No Sites Found|SitesFavorites]]
+* [[Local OCPP][LocalOCPP]]
