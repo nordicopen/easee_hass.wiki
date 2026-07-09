@@ -11,6 +11,8 @@ General hints:
 The control of the easee charger is done using HA actions (previously known as services). General information about actions in HA can be found here:
 https://www.home-assistant.io/docs/automation/action/
 
+All actions tat the easee integration supports can be found under developer tools->Actions along with some short help text that explains what each action does.
+
 Pause and resume are the commands you should use, not start and stop. Start and stop controls authentication of the charger from the cloud (instead of by RFID etc). If your charger is not set up with authentication enabled, start and stop will do nothing.
 
 To control the charging current, using the circuit dynamic limit usually works best for most users. Set it to less than 6A when you want charging to pause and set it to 6A or more when you want it to charge. If you set 2 of the phase limits to 0 and the charger is in automatic phase mode, it will switch to single phase charging on the phase where the charging is allowed. (Note that there is no interface to tell the car more than one current limit, so setting different current limit on the phases serves only the purpose of telling the charger when to switch over to single phase charging, you can not tell the car to draw different amount of current on different phases, trying to do so will only result in a lower current on all of the phases).
