@@ -11,7 +11,7 @@ General hints:
 The control of the easee charger is done using HA actions (previously known as services). General information about actions in HA can be found here:
 https://www.home-assistant.io/docs/automation/action/
 
-All actions tat the easee integration supports can be found under developer tools->Actions along with some short help text that explains what each action does.
+All actions that the easee integration supports can be found under developer tools->Actions along with some short help text that explains what each action does.
 
 Pause and resume are the commands you should use, not start and stop. Start and stop controls authentication of the charger from the cloud (instead of by RFID etc). If your charger is not set up with authentication enabled, start and stop will do nothing.
 
