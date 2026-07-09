@@ -21,4 +21,4 @@ If you have more than one charger, you may want to use the charger dynamic curre
 
 It is also possible to set other limits through this integration, but only the ones called "dynamic" are recommended to use on a regular basis since the others ones are stored in flash memory and therefore risks to wear out the flash if used too often.
 
-If the service to set a limit is called with the same exact current as already registered in the cloud, the API will not be called at all. This allows for running automations on regular intervals and set the current limits every time it runs, without causing an excess of calls to the API.
+If the action to set a limit is called with the same exact current as already registered in the cloud, the API will not be called at all. This allows for running automations on regular intervals and set the current limits every time it runs, without causing an excess of calls to the API.
